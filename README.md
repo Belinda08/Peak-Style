@@ -23,11 +23,11 @@ Find Your Style Form
 
 
 Built with
-Frontend: HTML, CSS, JavaScript; 
-Backend: Python, FastAPI; 
-AI: Google Gemini API; 
-Weather: WeatherAPI; 
-Storage: SQLite, plus image folders for photos; 
+Frontend: HTML, CSS, JavaScript/
+Backend: Python, FastAPI/
+AI: Google Gemini API/
+Weather: WeatherAPI/
+Storage: SQLite, plus image folders for photos/
 Hosting: Render
 
 
