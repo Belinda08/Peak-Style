@@ -52,4 +52,6 @@ bash start.sh
 ```
  
 Open http://localhost:8443 in your browser. Never commit `.env` to the repo.
+
+> **Note:** This is a shared demo. Please don't upload personal photos. Uploaded items may be erased when the app restarts.
  
